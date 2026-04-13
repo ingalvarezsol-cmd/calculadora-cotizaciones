@@ -1,0 +1,3 @@
+- [Project overview](project_overview.md) — Calculadora de cotizaciones para agencia de automatización con IA; servicio principal chatbots con IA
+- [Memory discipline](feedback_memory_discipline.md) — Usuario exige que Claude mantenga memoria actualizada constantemente
+- [Project stack](project_stack.md) — Next.js 16 + TS + Tailwind v4 + Framer Motion; dark glassmorphism con Space Grotesk + JetBrains Mono
